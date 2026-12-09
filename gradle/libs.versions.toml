@@ -23,7 +23,7 @@ material3 = "1.11.0-alpha07"
 # every Core module depends on com.awakekt.awake:bom, so the newest Core in the build lifts all of
 # them, a Vulkan release's included. To state the version, implementation(platform("com.awakekt.awake:bom:<awake>")).
 awake = "0.96.0"
-awake-vulkan = "0.1.83"
+awake-vulkan = "0.1.84"
 # WebGPU is published only as snapshots. Pin "<awake>-SNAPSHOT": the WebGPU snapshot of the release
 # above (from Core's tag run once it publishes one, otherwise the last main build before the cut);
 # never the next patch.
